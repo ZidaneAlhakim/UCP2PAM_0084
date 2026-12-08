@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
-import com.example.ternakku.ui.theme.TernakKUTheme
 import com.example.ternakku.ui.theme.TernakKuTheme
 import com.example.ternakku.uicontroller.TernakApp
 
