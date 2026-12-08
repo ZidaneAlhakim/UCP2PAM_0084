@@ -1,4 +1,4 @@
-package com.example.ternakku.repositori
+package com.example.ternakku.repository
 
 import com.example.ternakku.apiservice.TernakApiService
 import com.example.ternakku.local.TokenManager

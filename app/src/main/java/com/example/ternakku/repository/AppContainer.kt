@@ -1,4 +1,4 @@
-package com.example.ternakku.repositori
+package com.example.ternakku.repository
 
 import android.content.Context
 import com.example.ternakku.apiservice.AuthInterceptor
